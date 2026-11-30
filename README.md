@@ -11,6 +11,8 @@
 A Rust library and CLI for Cartesian MRI k-space reconstruction from
 [ISMRMRD](https://ismrmrd.github.io/) `.h5` files.
 
+If OpenKSpace is useful to you, starring the repo helps other people find it.
+
 See [CHANGELOG.md](CHANGELOG.md) for version history.
 
 ## Features
