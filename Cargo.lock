@@ -345,9 +345,9 @@ checksum = "4f467dd6dccf739c208452f8014c75c18bb8301b050ad1cfb27153803edb0f51"
 
 [[package]]
 name = "hdf5-metno"
-version = "0.15.1"
+version = "0.15.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7aff3a4833f1adfd8644b045749c6f5b0fd789673f289ff835fe7196e5800bd2"
+checksum = "5d93f54e72e1272a296c08225b53cffdab903ca3f7c588fcd50edc03e22c5342"
 dependencies = [
  "bitflags",
  "blosc-src",
@@ -375,9 +375,9 @@ dependencies = [
 
 [[package]]
 name = "hdf5-metno-sys"
-version = "0.12.4"
+version = "0.12.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "567a57ee34c38263f551f2cf02b95675def6b91d0e321c5e70f8c6d5ef9cee87"
+checksum = "0d731b808b02d933220f24c0d3c4fb550ab6764004bb08cac32a3428c53c777e"
 dependencies = [
  "libc",
  "libloading",
