@@ -12,6 +12,13 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
   which resolves to the latest archived version, instead of the DOI of the
   0.3.0 version record.
 
+### Security
+
+- Require `hdf5-metno` 0.15.5 or later, which fixes RUSTSEC-2026-0719: a
+  stack buffer overflow when reading a file whose datatype contains an
+  enum with an oversized base type. The dataset and attribute reads in 0.3.0
+  and 0.4.0 can reach it when opening a crafted file.
+
 ## [0.4.0] - 2026-11-26
 
 First crates.io release since 0.2.0. Version 0.3.0 was tagged and has a
