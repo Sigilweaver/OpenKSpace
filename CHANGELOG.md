@@ -16,8 +16,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 - Require `hdf5-metno` 0.15.5 or later, which fixes RUSTSEC-2026-0719: a
   stack buffer overflow when reading a file whose datatype contains an
-  enum with an oversized base type. Every dataset read checks the file's
-  datatype, so opening a crafted file with 0.4.0 or earlier could reach it.
+  enum with an oversized base type. The dataset and attribute reads in 0.3.0
+  and 0.4.0 can reach it when opening a crafted file.
 
 ## [0.4.0] - 2026-11-26
 
